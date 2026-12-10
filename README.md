@@ -1,5 +1,3 @@
-# Cyber_Attack_DBSCAN
-Cyber Attack Detection using DBSCAN Unsupervised Machine Learning to identify suspicious network traffic patterns and anomalies.
 # Cyber Attack Detection Using DBSCAN
 
 This project focuses on identifying potential cyber attacks and unusual network activities using **DBSCAN (Density-Based Spatial Clustering of Applications with Noise)**, an unsupervised machine learning algorithm.
